@@ -1,14 +1,14 @@
 fastapi==0.116.1
 langdetect==1.0.9
 libclang==18.1.1
-starlette==0.49.1
+starlette==1.0.1
 pydantic==2.11.7
 pydantic-core==2.33.2
 annotated-types==0.7.0
 typing-inspection==0.4.1
 
 uvicorn[standard]==0.29.0
-torch==2.8.0
+torch==2.12.0
 # torchvision==0.21.0
 # torchaudio==2.6.0
 
@@ -19,6 +19,6 @@ sacremoses
 
 
 # For GPU environment
-# torch==2.8.0+cu124
+# torch==2.12.0+cu124
 # torchaudio==2.6.0+cu124
 # torchvision==0.21.0+cu124
